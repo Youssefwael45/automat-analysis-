@@ -12,9 +12,9 @@ if __name__ == "__main__":
         print("1. Clean and Standardize Data")
         print("2. View Data Statistics & Correlation")
         print("3. Create Interactive Visualization")
-        print("5. Exit")
+        print("4. Exit")
         
-        choice = input("Enter your choice (1-5): ")
+        choice = input("Enter your choice (1-4): ")
         
         if choice == '1':
             df = clean_data(df)
