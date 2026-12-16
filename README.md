@@ -1,8 +1,30 @@
-# Smart Data Engine
+# 🧹 Smart Data Engine: Interactive CSV Analysis CLI
 
-Smart Data Engine is a simple Python command-line project for basic CSV analysis. It lets the user choose a dataset, clean it interactively, inspect statistics, and generate common visualizations.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0)
 
-This project is built around `pandas`, `matplotlib`, `seaborn`, and `numpy`, and is aimed at small-to-medium tabular datasets stored as CSV files.
+A menu-driven Python tool for exploratory data analysis (EDA).
+You pick a CSV, and it cleans the data (types, duplicates, missing values), prints statistics and correlations, and draws charts.
+You don't have to write any pandas code.
+
+It ships with a **Glassdoor data-science jobs** dataset (salaries, ratings, locations) to explore.
+
+## 🔄 Pipeline
+
+```mermaid
+flowchart LR
+    A[📂 csv files/] --> B[load_data<br/>choose a dataset]
+    B --> M{Main menu}
+    M -->|1| C[clean_data<br/>drop ID cols · dedupe<br/>type inference · impute]
+    M -->|2| D[show_statistics<br/>mean / median / std<br/>correlation heatmap]
+    M -->|3| E[visualize_data<br/>scatter · line · bar<br/>histogram · pie]
+    C --> M
+    D --> M
+    E --> M
+```
 
 ## Features
 
@@ -167,3 +189,10 @@ These are used as sample input datasets for testing and exploration.
 ## Author
 
 Repository owner: `Youssefwael45`
+
+---
+
+## 👤 Author
+
+**Youssef Wael Mahmoud**
+[GitHub @Youssefwael45](https://github.com/Youssefwael45) · [LinkedIn](https://www.linkedin.com/in/youssef-wael-datascience)
